@@ -1,0 +1,152 @@
+html,
+body,
+button,
+input,
+select,
+textarea,
+.btn,
+.form-control,
+.form-select,
+.dropdown-menu,
+.modal,
+.table,
+[class]:not(.bi):not([class^="bi-"]):not([class*=" bi-"]):not(.fa):not(.fas):not(.far):not(.fab):not([class^="fa-"]):not([class*=" fa-"]) {
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-synthesis-weight: none;
+}
+
+html,
+body {
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+}
+
+:root {
+    --cz-font-sans-serif: Arial, Helvetica, sans-serif;
+    --cz-body-font-family: Arial, Helvetica, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+b,
+strong,
+.fw-bold,
+.fw-bolder,
+.rm-title,
+.contract-page-title,
+.contract-mode-title,
+.auth-title,
+.auth-logo,
+.logo-text,
+.sec-title,
+.post-title,
+.related-title,
+.tm-section-head h2,
+.tm-category-header h1,
+.news-card-title,
+.listing-page-title,
+.pg-title,
+.sidebar-name,
+.adrop-name,
+[style*="font-weight:800"],
+[style*="font-weight: 800"],
+[style*="font-weight:900"],
+[style*="font-weight: 900"] {
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-weight: 700 !important;
+    letter-spacing: 0 !important;
+}
+
+.rm-title,
+.contract-page-title,
+.contract-mode-title,
+.sidebar-name,
+.adrop-name,
+.logo-text {
+    line-height: 1.28 !important;
+}
+
+.hero-title,
+.hero-title .highlight {
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: clamp(2rem, 4.1vw, 3rem) !important;
+    font-weight: 700 !important;
+    line-height: 1.22 !important;
+    letter-spacing: 0 !important;
+}
+
+.tm-section-head h2,
+.tm-category-header h1,
+.sec-title {
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: 1.35rem !important;
+    font-weight: 700 !important;
+    line-height: 1.28 !important;
+    letter-spacing: 0 !important;
+}
+
+.tm-card-title,
+.title-link,
+.new-title,
+.related-post-title {
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: .95rem !important;
+    font-weight: 700 !important;
+    line-height: 1.45 !important;
+    letter-spacing: 0 !important;
+}
+
+.price,
+.tm-card-price,
+.post-price {
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-weight: 700 !important;
+    letter-spacing: 0 !important;
+}
+
+button,
+.btn,
+.rm-btn,
+.btn-post,
+.btn-search,
+.btn-filter-nav,
+.contract-status-pill,
+.rm-badge,
+.badge,
+.status,
+[class*="badge"]:not(.bi):not([class^="bi-"]):not([class*=" bi-"]),
+[class*="pill"]:not(.bi):not([class^="bi-"]):not([class*=" bi-"]),
+[class*="btn"]:not(.bi):not([class^="bi-"]):not([class*=" bi-"]) {
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-weight: 700 !important;
+    letter-spacing: 0 !important;
+    line-height: 1.2 !important;
+}
+
+.rm-badge,
+.contract-status-pill,
+.badge,
+[class*="badge"]:not(.bi):not([class^="bi-"]):not([class*=" bi-"]),
+[class*="pill"]:not(.bi):not([class^="bi-"]):not([class*=" bi-"]) {
+    white-space: nowrap !important;
+    word-break: normal !important;
+    overflow-wrap: normal !important;
+}
+
+@media (max-width: 576px) {
+    .hero-title,
+    .hero-title .highlight {
+        font-size: 1.9rem !important;
+    }
+
+    .tm-section-head h2,
+    .tm-category-header h1,
+    .sec-title {
+        font-size: 1.12rem !important;
+    }
+}
