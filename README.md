@@ -1,19 +1,10 @@
 # HaNoiTroVN
 
-## Thông tin đồ án
-
-- **Loại đồ án:** Đồ án tốt nghiệp
-- **Đề tài:** XÂY DỰNG HỆ THỐNG ỨNG DỤNG WEB HỖ TRỢ TÌM KIẾM VÀ CHO THUÊ PHÒNG TRỌ Ở HÀ NỘI
-- **Sinh viên thực hiện:** Trần Hồng Quân
-- **Mã sinh viên:** 2022605308
-- **Lớp:** KHMT02
-- **Giảng viên hướng dẫn:** ThS. Vũ Thị Dương
-
 ## Giới thiệu
 
 HaNoiTroVN là hệ thống web hỗ trợ kết nối người có nhu cầu thuê trọ với chủ nhà tại Hà Nội. Người tìm trọ có thể tra cứu tin đăng theo khu vực, mức giá, diện tích và xem vị trí trên bản đồ. Chủ nhà có thể đăng tin, quản lý phòng, khách thuê, hợp đồng và hóa đơn. Quản trị viên chịu trách nhiệm quản lý người dùng, kiểm duyệt nội dung và theo dõi hoạt động của hệ thống.
 
-Hệ thống được xây dựng phục vụ mục đích học tập và nghiên cứu trong phạm vi đồ án tốt nghiệp.
+Hệ thống được xây dựng phục vụ mục đích học tập và nghiên cứu.
 
 ## Chức năng chính
 
@@ -323,5 +314,3 @@ tests/               Mã kiểm thử
 ## Tác giả
 
 - **Trần Hồng Quân**
-- Mã sinh viên: **2022605308**
-- Lớp: **KHMT02**
